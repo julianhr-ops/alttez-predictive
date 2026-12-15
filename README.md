@@ -1,3 +1,5 @@
+> **This repository moved to [heredia-stack/alttez-predictive](https://github.com/heredia-stack/alttez-predictive).** It is archived and no longer updated. The daily process, issues and releases live in the new repository.
+
 # ALTTEZ Predictive Engine
 
 [![CI](https://github.com/julianhr-ops/alttez-predictive/actions/workflows/ci.yml/badge.svg)](https://github.com/julianhr-ops/alttez-predictive/actions/workflows/ci.yml)
